@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="3" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-08T19:31:24 EET" name="Default suite" finished-at="2025-09-08T19:31:25 EET" duration-ms="1731">
+    <groups>
+    </groups>
+    <test started-at="2025-09-08T19:31:24 EET" name="Default test" finished-at="2025-09-08T19:31:25 EET" duration-ms="1731">
+      <class name="TestCheckout">
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:TestCheckout@3a6f2de3]" started-at="2025-09-08T19:31:24 EET" name="SetUp" finished-at="2025-09-08T19:31:25 EET" duration-ms="825" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="LoginWithNormalUser()[pri:1, instance:TestCheckout@3a6f2de3]" started-at="2025-09-08T19:31:25 EET" name="LoginWithNormalUser" finished-at="2025-09-08T19:31:25 EET" duration-ms="426" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginWithNormalUser -->
+        <test-method signature="AddTwoRandomItems()[pri:2, instance:TestCheckout@3a6f2de3]" started-at="2025-09-08T19:31:25 EET" name="AddTwoRandomItems" finished-at="2025-09-08T19:31:25 EET" duration-ms="421" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddTwoRandomItems -->
+      </class> <!-- TestCheckout -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
